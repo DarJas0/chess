@@ -1,0 +1,20 @@
+#chessboard{
+    width: 800px;
+    height: 800px;
+    border: 2px solid black;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+}
+
+.square{
+    border: 2px solid black;
+}
+
+.white-square{
+    background-color: beige;
+}
+
+.black-square{
+    background-color: #779556;
+}
